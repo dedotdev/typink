@@ -3207,6 +3207,80 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@ledgerhq/devices@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@ledgerhq/devices@npm:8.5.0"
+  dependencies:
+    "@ledgerhq/errors": "npm:^6.24.0"
+    "@ledgerhq/logs": "npm:^6.13.0"
+    rxjs: "npm:^7.8.1"
+    semver: "npm:^7.3.5"
+  checksum: 10/0b2c9aab492a25d575816a5d0d4013dc5ad8f55750d69462dbf4784d07477809922fab54264c4352b16be5f896d08399fd479511d27c6a1b52af90e0116484e5
+  languageName: node
+  linkType: hard
+
+"@ledgerhq/devices@npm:8.7.0":
+  version: 8.7.0
+  resolution: "@ledgerhq/devices@npm:8.7.0"
+  dependencies:
+    "@ledgerhq/errors": "npm:^6.27.0"
+    "@ledgerhq/logs": "npm:^6.13.0"
+    rxjs: "npm:^7.8.1"
+    semver: "npm:^7.3.5"
+  checksum: 10/0823bebcde4ea6c6f59abe977e110d669f23abde9b05b19fc18555c85fc49a7d14940b1f17c4d4c1fa11bb74e59ec8390348ea8561c4defa6c79d082ec2f6166
+  languageName: node
+  linkType: hard
+
+"@ledgerhq/errors@npm:^6.24.0, @ledgerhq/errors@npm:^6.27.0":
+  version: 6.35.0
+  resolution: "@ledgerhq/errors@npm:6.35.0"
+  checksum: 10/1bbc4a314d22aca480a5433c9d4b5aded9907c86073ac8678c3f6bb50b6627973f12a5f93040993bf313aed8e8db72ce67758f5ae7b51b5302d8a05cf8055a15
+  languageName: node
+  linkType: hard
+
+"@ledgerhq/hw-transport-webusb@npm:6.29.13":
+  version: 6.29.13
+  resolution: "@ledgerhq/hw-transport-webusb@npm:6.29.13"
+  dependencies:
+    "@ledgerhq/devices": "npm:8.7.0"
+    "@ledgerhq/errors": "npm:^6.27.0"
+    "@ledgerhq/hw-transport": "npm:6.31.13"
+    "@ledgerhq/logs": "npm:^6.13.0"
+  checksum: 10/280def2929f72df93e7c1e83fe263a40f18b602cb2f48a9437120229df9841f594278afff06b8430b1c24cf2213c5e8225ec552688885154d57bfcb0dd9103dd
+  languageName: node
+  linkType: hard
+
+"@ledgerhq/hw-transport@npm:6.31.13":
+  version: 6.31.13
+  resolution: "@ledgerhq/hw-transport@npm:6.31.13"
+  dependencies:
+    "@ledgerhq/devices": "npm:8.7.0"
+    "@ledgerhq/errors": "npm:^6.27.0"
+    "@ledgerhq/logs": "npm:^6.13.0"
+    events: "npm:^3.3.0"
+  checksum: 10/beda23af3dae620a31867b7b6f1b7d5414bf4e070e62d497aeeba470044481cf0a9c1c6028ee15ef49b25556d23441f566d603739b397ca3d666e312a9c6eb31
+  languageName: node
+  linkType: hard
+
+"@ledgerhq/hw-transport@npm:6.31.9":
+  version: 6.31.9
+  resolution: "@ledgerhq/hw-transport@npm:6.31.9"
+  dependencies:
+    "@ledgerhq/devices": "npm:8.5.0"
+    "@ledgerhq/errors": "npm:^6.24.0"
+    "@ledgerhq/logs": "npm:^6.13.0"
+    events: "npm:^3.3.0"
+  checksum: 10/e12728604ddddc20453425fa020dea84c770bfbb0900a59dd91148783fb25db38d1e0768c964c5546cdbc3ed95575de5918c480639d22f7c5b8c3e3c65f9022f
+  languageName: node
+  linkType: hard
+
+"@ledgerhq/logs@npm:^6.13.0":
+  version: 6.17.0
+  resolution: "@ledgerhq/logs@npm:6.17.0"
+  checksum: 10/81332b4db29e1e76ee24f8d741d30152b5c0676e58feedebfde93c7ef4bd641813596d9402d734af779fe3cb6e28599b91b6e6f57ac0017d1231f7d2dad49404
+  languageName: node
+  linkType: hard
+
 "@lerna/child-process@npm:7.4.2":
   version: 7.4.2
   resolution: "@lerna/child-process@npm:7.4.2"
@@ -3307,29 +3381,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@luno-kit/core@npm:0.0.8":
-  version: 0.0.8
-  resolution: "@luno-kit/core@npm:0.0.8"
+"@luno-kit/core@npm:0.0.13":
+  version: 0.0.13
+  resolution: "@luno-kit/core@npm:0.0.13"
   dependencies:
     "@dedot/chaintypes": "npm:0.152.0"
+    "@ledgerhq/hw-transport-webusb": "npm:6.29.13"
     "@mimirdev/apps-inject": "npm:3.2.0"
     "@polkadot-api/pjs-signer": "npm:0.6.14"
     "@walletconnect/universal-provider": "npm:2.21.4"
+    "@zondax/ledger-substrate": "npm:2.0.0"
+    buffer: "npm:6.0.3"
     dedot: "npm:0.16.0"
     eventemitter3: "npm:5.0.1"
   peerDependencies:
     "@dedot/chaintypes": ^0.152.0
     dedot: ^0.16.0
-  checksum: 10/e8ecebfad2c409145f44cc90da5c5f7ba5cb6dc5c8cec4e57e0fe6d0e715d18aee5c454efc994d99d9a6add4beed5df8bda73284e210d220da068ab2a2c654b1
+  checksum: 10/ec042066197312d3de8177533ee63475bed1ba50544baaab72c3b42f916553c2b1f46442ab6b7ee818b286b19777a025a644e0e8d9e0bb185a2acf042ba142bf
   languageName: node
   linkType: hard
 
-"@luno-kit/react@npm:^0.0.8":
-  version: 0.0.8
-  resolution: "@luno-kit/react@npm:0.0.8"
+"@luno-kit/react@npm:^0.0.13":
+  version: 0.0.13
+  resolution: "@luno-kit/react@npm:0.0.13"
   dependencies:
     "@dedot/chaintypes": "npm:0.152.0"
-    "@luno-kit/core": "npm:0.0.8"
+    "@luno-kit/core": "npm:0.0.13"
     dedot: "npm:0.16.0"
     zustand: "npm:5.0.4"
   peerDependencies:
@@ -3338,7 +3415,7 @@ __metadata:
     dedot: ^0.16.0
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
-  checksum: 10/dc63226cc9dff87855c85ba929594cc93e98cd7c7ee401a631780fd93b3b345a23de425710eec3b61fd00d998c650720fe2fc1a65d6ac7459e3ef0a5419a7e9b
+  checksum: 10/830572ad3415880fc91b076b1e94a34c8c7ff04f7134fdb1b1aac773ea81acceb40c1db183a786cc0846a5bbacb7ca9455faa2cdeaafbaf815ac3132251898c8
   languageName: node
   linkType: hard
 
@@ -7187,6 +7264,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@zondax/ledger-js@npm:^1.3.1":
+  version: 1.3.1
+  resolution: "@zondax/ledger-js@npm:1.3.1"
+  dependencies:
+    "@ledgerhq/hw-transport": "npm:6.31.9"
+  checksum: 10/d0354b61754fe4c57d38a6a2603d5d054af60ce4e7527733acc87e20a309890c314f2b8919e2be2a40a6b3e2d8ac7972d5bc9b895a68039237b43c1ff9e9c5ad
+  languageName: node
+  linkType: hard
+
+"@zondax/ledger-substrate@npm:2.0.0":
+  version: 2.0.0
+  resolution: "@zondax/ledger-substrate@npm:2.0.0"
+  dependencies:
+    "@ledgerhq/hw-transport": "npm:6.31.13"
+    "@zondax/ledger-js": "npm:^1.3.1"
+    axios: "npm:^1.13.2"
+  checksum: 10/14219165ba77ac0efc0dac5c64539cb25463bc1fc3c1c1ed6c2b4dab9307b7515bd41d9954c3ba523c8b76f1521e9b03713faad6414ec81be9697b9d98a91920
+  languageName: node
+  linkType: hard
+
 "JSONStream@npm:^1.3.5":
   version: 1.3.5
   resolution: "JSONStream@npm:1.3.5"
@@ -7692,6 +7789,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"axios@npm:^1.13.2":
+  version: 1.16.1
+  resolution: "axios@npm:1.16.1"
+  dependencies:
+    follow-redirects: "npm:^1.16.0"
+    form-data: "npm:^4.0.5"
+    https-proxy-agent: "npm:^5.0.1"
+    proxy-from-env: "npm:^2.1.0"
+  checksum: 10/9b6218cf96321cfbbf8f160658d695367114bcf4fb62492bdc1ccd647f184b5c71ae400e5ecaaf41079bc561de2ecbaf1fec63f398b3ec53389beff7694df64c
+  languageName: node
+  linkType: hard
+
 "babel-plugin-macros@npm:^3.1.0":
   version: 3.1.0
   resolution: "babel-plugin-macros@npm:3.1.0"
@@ -7881,6 +7990,16 @@ __metadata:
   version: 1.1.2
   resolution: "buffer-from@npm:1.1.2"
   checksum: 10/0448524a562b37d4d7ed9efd91685a5b77a50672c556ea254ac9a6d30e3403a517d8981f10e565db24e8339413b43c97ca2951f10e399c6125a0d8911f5679bb
+  languageName: node
+  linkType: hard
+
+"buffer@npm:6.0.3":
+  version: 6.0.3
+  resolution: "buffer@npm:6.0.3"
+  dependencies:
+    base64-js: "npm:^1.3.1"
+    ieee754: "npm:^1.2.1"
+  checksum: 10/b6bc68237ebf29bdacae48ce60e5e28fc53ae886301f2ad9496618efac49427ed79096750033e7eab1897a4f26ae374ace49106a5758f38fb70c78c9fda2c3b1
   languageName: node
   linkType: hard
 
@@ -9204,7 +9323,7 @@ __metadata:
     "@emotion/react": "npm:^11.14.0"
     "@emotion/styled": "npm:^11.14.0"
     "@esbuild-plugins/node-globals-polyfill": "npm:^0.2.3"
-    "@luno-kit/react": "npm:^0.0.8"
+    "@luno-kit/react": "npm:^0.0.13"
     "@luno-kit/ui": "npm:^0.0.8"
     "@tanstack/react-query": "npm:5.81.5"
     "@types/react": "npm:^19.1.1"
@@ -10875,6 +10994,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"follow-redirects@npm:^1.16.0":
+  version: 1.16.0
+  resolution: "follow-redirects@npm:1.16.0"
+  peerDependenciesMeta:
+    debug:
+      optional: true
+  checksum: 10/3fbe3d80b3b544c22705d837aa5d4a0d07a740d913534a2620b0a004c610af4148e3b58723536dd099aaa1c9d3a155964bde9665d6e5cb331460809a1fc572fd
+  languageName: node
+  linkType: hard
+
 "for-each@npm:^0.3.3, for-each@npm:^0.3.5":
   version: 0.3.5
   resolution: "for-each@npm:0.3.5"
@@ -10902,6 +11031,19 @@ __metadata:
     combined-stream: "npm:^1.0.8"
     mime-types: "npm:^2.1.12"
   checksum: 10/6adb1cff557328bc6eb8a68da205f9ae44ab0e88d4d9237aaf91eed591ffc64f77411efb9016af7d87f23d0a038c45a788aa1c6634e51175c4efa36c2bc53774
+  languageName: node
+  linkType: hard
+
+"form-data@npm:^4.0.5":
+  version: 4.0.5
+  resolution: "form-data@npm:4.0.5"
+  dependencies:
+    asynckit: "npm:^0.4.0"
+    combined-stream: "npm:^1.0.8"
+    es-set-tostringtag: "npm:^2.1.0"
+    hasown: "npm:^2.0.2"
+    mime-types: "npm:^2.1.12"
+  checksum: 10/52ecd6e927c8c4e215e68a7ad5e0f7c1031397439672fd9741654b4a94722c4182e74cc815b225dcb5be3f4180f36428f67c6dd39eaa98af0dcfdd26c00c19cd
   languageName: node
   linkType: hard
 
@@ -11695,7 +11837,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"https-proxy-agent@npm:^5.0.0":
+"https-proxy-agent@npm:^5.0.0, https-proxy-agent@npm:^5.0.1":
   version: 5.0.1
   resolution: "https-proxy-agent@npm:5.0.1"
   dependencies:
@@ -11805,7 +11947,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ieee754@npm:^1.1.13":
+"ieee754@npm:^1.1.13, ieee754@npm:^1.2.1":
   version: 1.2.1
   resolution: "ieee754@npm:1.2.1"
   checksum: 10/d9f2557a59036f16c282aaeb107832dc957a93d73397d89bbad4eb1130560560eb695060145e8e6b3b498b15ab95510226649a0b8f52ae06583575419fe10fc4
@@ -15377,6 +15519,13 @@ __metadata:
   version: 1.1.0
   resolution: "proxy-from-env@npm:1.1.0"
   checksum: 10/f0bb4a87cfd18f77bc2fba23ae49c3b378fb35143af16cc478171c623eebe181678f09439707ad80081d340d1593cd54a33a0113f3ccb3f4bc9451488780ee23
+  languageName: node
+  linkType: hard
+
+"proxy-from-env@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "proxy-from-env@npm:2.1.0"
+  checksum: 10/fbbaf4dab2a6231dc9e394903a5f66f20475e36b734335790b46feb9da07c37d6b32e2c02e3e2ea4d4b23774c53d8562e5b7cc73282cb43f4a597b7eacaee2ee
   languageName: node
   linkType: hard
 
